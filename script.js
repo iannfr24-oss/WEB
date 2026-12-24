@@ -4,16 +4,16 @@
 // Biarkan "" jika slot belum diisi
 // =======================================================
 const model3DAssets = [
-    "asset/3d/trafficlight.glb", // Slot 1
-    "asset/3d/ash.glb", // Slot 2
-    "asset/3d/lzysstxocean.glb", // Slot 3
-    "asset/3d/lzysstxsedotwc.glb", // Slot 4
-    "asset/3d/libst.glb", // Slot 5
-    "asset/3d/keychain.glb", // Slot 6
-    "asset/3d/building.glb", // Slot 7
-    "asset/3d/ufo.glb", // Slot 8
-    "asset/3d/naza.glb", // Slot 9
-    "asset/3d/dufflebag.glb", // Slot 10
+    "trafficlight.glb", // Slot 1
+    "ash.glb", // Slot 2
+    "lzysstxocean.glb", // Slot 3
+    "lzysstxsedotwc.glb", // Slot 4
+    "libst.glb", // Slot 5
+    "keychain.glb", // Slot 6
+    "building.glb", // Slot 7
+    "ufo.glb", // Slot 8
+    "naza.glb", // Slot 9
+    "dufflebag.glb", // Slot 10
     "", // Slot 11
 
 ];
