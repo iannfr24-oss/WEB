@@ -1,0 +1,144 @@
+@font-face {
+    font-family: "satoshi";
+    src: url("asset/font/Satoshi-Medium.otf") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+.center-pill {
+    font-family: satoshi;
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 6px 5px 14px;
+    background: transparent;
+    border: 1.5px solid #F5F5F5;
+    border-radius: 10px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    white-space: nowrap;
+}
+
+.pill-brand {
+    font-size: 15px;
+    letter-spacing: -0.02em;
+    color: #f5f5f5;
+    user-select: none;
+    justify-content: left;
+}
+
+.pill-dots {
+    border: 1.5px solid #F5F5F5;
+    border-radius: 10px;
+    width: 28px;
+    height: 14px;
+    background: linear-gradient(90deg, #fc5eca 0%, #d8ff00 100%);
+    flex-shrink: 0;
+}
+
+.pill-menu-btn {
+    border: 1.5px solid #F5F5F5;
+    border-radius: 10px;
+    padding: 5px 10px;
+    background: var(--accent);
+    color: var(--ink);
+    font-size: 0.75rem;
+    font-family: satoshi;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.pill-menu-btn:hover {
+    transform: scale(1.04);
+}
+
+/* Overlay menu sejajar di atas (di bawah .center-pill) */
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 65px;
+    background: transparent;
+    backdrop-filter: blur(8px);
+}
+
+.menu-overlay[hidden] {
+    display: none;
+}
+
+.menu-card {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 3px;
+    padding: 15px 88px;
+    background: transparent;
+    border: 1.5px solid #f5f5f5;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.menu-card a {
+    font-family: satoshi;
+    font-size: 14px;
+    text-decoration: none;
+    color: #f5f5f5;
+    justify-content: left;
+    align-items: center;
+}
+
+.menu-card a:hover {
+    text-decoration: none;
+    color: #fc5eca;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: black;
+    /* Ganti warna background halaman di sini */
+    color: #F5F5F5;
+    /* Ganti warna teks default di sini */
+    font-family: satoshi, sans-serif;
+    display: flex;
+    justify-content: center;
+    /* Tengah horizontal */
+    align-items: center;
+    /* Tengah vertikal */
+}
+
+.paragraf {
+    width: 100%;
+    max-width: 680px;
+    /* Batasi lebar blok agar tidak kepanjangan */
+    padding: 24px;
+    box-sizing: border-box;
+    text-align: justify;
+    /* Rata kiri-kanan */
+    position: relative;
+    z-index: 1;
+    font-family: satoshi;
+}
+
+.paragraf p {
+    margin: 0 0 16px 0;
+    line-height: 1.7;
+}
+
+.paragraf .thanks {
+    margin: 0;
+    text-align: center;
+    /* Opsional: atau ubah jadi justify / right */
+    font-family: satoshi;
+}

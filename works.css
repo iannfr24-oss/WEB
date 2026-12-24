@@ -1,0 +1,680 @@
+*,
+html,
+body {
+    overflow-x: hidden;
+    -ms-overflow-style: none;
+    /* IE dan Edge lama */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Edge, Safari, Opera */
+}
+
+/* FONT */
+@font-face {
+    font-family: satoshi regular;
+    src: url(asset/font/Satoshi-Regular.otf);
+}
+
+@font-face {
+    font-family: satoshi medium;
+    src: url(asset/font/Satoshi-Medium.otf);
+}
+
+/* FONT END */
+
+.menu-overlay {
+    display: none;
+}
+
+.menu-overlay.is-open {
+    display: block;
+}
+
+.menu-card {
+    position: fixed;
+    top: 65px;
+    /* sesuaikan jaraknya tepat di bawah .center-pill */
+    left: 50%;
+    transform: translateX(-50%);
+    width: fit-content;
+    /* atau samakan px-nya dengan lebar .center-pill di home page */
+    /* opsional: sesuaikan agar pas dengan lebar kapsul navbar */
+    z-index: 100;
+    box-sizing: border-box;
+}
+
+
+.parallax {
+    position: relative;
+    overflow: hidden;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    transition: background-image 0.5s ease;
+}
+
+/* PAGE 1 */
+.parallax.page1 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page1 {
+    background-image: url(visual\ page/lzysstxocean.jpg);
+}
+
+.page.slide-0 {
+    background-image: url(visual\ page/lzysstxocean.jpg);
+}
+
+.page.slide-1 {
+    background-image: url(visual\ page/lzysstxocean2.jpg);
+}
+
+.page.slide-2 {
+    background-image: url(visual\ page/lzysstxocean3.jpg);
+}
+
+.page.slide-3 {
+    background-image: url(visual\ page/lzysstxocean4.jpg);
+}
+
+.paragraf-page1 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page1 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page1 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page1 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.p-paragraf1 {
+    width: 100%;
+    text-align: justify;
+}
+
+.p-paragraf2 {
+    width: 100%;
+    margin-top: 15px;
+    /* Atur jarak ke bawah dari paragraf di atasnya */
+    text-align: justify;
+}
+
+/* PAGE 1 END */
+
+/* PAGE 2 */
+.parallax.page2 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page2 {
+    background-image: url(visual\ page/lzysstxlrssc.jpg);
+}
+
+.page2.slide-0 {
+    background-image: url(visual\ page/lzysstxlrssc.jpg);
+}
+
+.page2.slide-1 {
+    background-image: url(visual\ page/lzysstxlrssc2.jpg);
+}
+
+.page2.slide-2 {
+    background-image: url(visual\ page/lzysstxlrssc3.jpg);
+}
+
+.page2.slide-3 {
+    background-image: url(visual\ page/lzysstxlrssc4.jpg);
+}
+
+.paragraf-page2 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page2 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page2 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page2 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PAGE 2 END */
+
+/* PAGE 3 */
+.parallax.page3 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page3 {
+    background-image: url(visual\ page/lzysstxnaza.jpg);
+}
+
+.page3.slide-0 {
+    background-image: url(visual\ page/lzysstxnaza.jpg);
+}
+
+.page3.slide-1 {
+    background-image: url(visual\ page/lzysstxnaza2.jpg);
+}
+
+.page3.slide-2 {
+    background-image: url(visual\ page/lzysstxnaza3.jpg);
+}
+
+.page3.slide-3 {
+    background-image: url(visual\ page/lzysstxnaza4.jpg);
+}
+
+.paragraf-page3 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page3 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page3 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page3 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PAGE 3 END */
+
+/* PAGE 4 */
+.parallax.page4 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page4 {
+    background-image: url(visual\ page/lzysstxsedotwc.jpg);
+}
+
+.page4.slide-0 {
+    background-image: url(visual\ page/lzysstxsedotwc.jpg);
+}
+
+.page4.slide-1 {
+    background-image: url(visual\ page/lzysstxsedotwc2.jpg);
+}
+
+.page4.slide-2 {
+    background-image: url(visual\ page/lzysstxsedotwc3.jpg);
+}
+
+.page4.slide-3 {
+    background-image: url(visual\ page/lzysstxsedotwc4.jpg);
+}
+
+.paragraf-page4 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page4 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page4 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page4 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PAGE 4 END */
+
+/* PAGE 5 */
+.parallax.page5 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page5 {
+    background-image: url(visual\ page/lzysstxaldi.jpg);
+}
+
+.page5.slide-0 {
+    background-image: url(visual\ page/lzysstxaldi.jpg);
+}
+
+.page5.slide-1 {
+    background-image: url(visual\ page/lzysstxaldi2.jpg);
+}
+
+.page5.slide-2 {
+    background-image: url(visual\ page/lzysstxaldi3.jpg);
+}
+
+.page5.slide-3 {
+    background-image: url(visual\ page/lzysstxaldi4.jpg);
+}
+
+.paragraf-page5 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page5 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page5 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page5 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PAGE 5 END */
+
+/* PAGE 6 */
+.parallax.page6 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page6 {
+    background-image: url(visual\ page/cd.jpg);
+}
+
+.page6.slide-0 {
+    background-image: url(visual\ page/cd.jpg);
+}
+
+.page6.slide-1 {
+    background-image: url(visual\ page/cd2.jpg);
+}
+
+.page6.slide-2 {
+    background-image: url(visual\ page/cd3.jpg);
+}
+
+.page6.slide-3 {
+    background-image: url(visual\ page/cd4.jpg);
+}
+
+.paragraf-page6 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page6 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page6 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page6 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PAGE 6 END */
+
+/* PAGE 7 */
+.parallax.page7 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page7 {
+    background-image: url(visual\ page/keychain.jpg);
+}
+
+.page7.slide-0 {
+    background-image: url(visual\ page/keychain.jpg);
+}
+
+.page7.slide-1 {
+    background-image: url(visual\ page/keychain2.jpg);
+}
+
+.page7.slide-2 {
+    background-image: url(visual\ page/keychain3.jpg);
+}
+
+.page7.slide-3 {
+    background-image: url(visual\ page/keychain4.jpg);
+}
+
+.paragraf-page7 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page7 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page7 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page7 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PAGE 7 END */
+
+/* PAGE 8 */
+.parallax.page8 {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    padding: 48px 36px;
+    /* jarak aman dari tepi atas, bawah, kiri, kanan */
+    box-sizing: border-box;
+}
+
+.page8 {
+    background-image: url(visual\ page/bag.jpg);
+}
+
+.page8.slide-0 {
+    background-image: url(visual\ page/bag.jpg);
+}
+
+.page8.slide-1 {
+    background-image: url(visual\ page/bag2.jpg);
+}
+
+.page8.slide-2 {
+    background-image: url(visual\ page/bag3.jpg);
+}
+
+.page8.slide-3 {
+    background-image: url(visual\ page/bag4.jpg);
+}
+
+.paragraf-page8 {
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* teks mengumpul rapi di tengah box, bukan meregang jauh */
+    align-items: stretch;
+    box-sizing: border-box;
+    height: auto;
+    min-height: calc(100vh - 96px);
+    max-width: 400px;
+    padding: 28px 36px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1.5px solid #000000;
+    border-radius: 10px;
+    text-align: justify;
+    text-justify: inter-word;
+    overflow-wrap: break-word;
+    word-break: normal;
+    color: #000000;
+    font-family: "Satoshi", system-ui, sans-serif;
+    font-size: medium;
+    line-height: 1.5;
+}
+
+.paragraf-page8 h1 {
+    margin-top: 0;
+    margin-bottom: 1px;
+}
+
+.paragraf-page8 h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.paragraf-page8 p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* PAGE 8 END */
