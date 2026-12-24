@@ -17,7 +17,7 @@
 /* FONT */
 @font-face {
     font-family: "satoshi";
-    src: url("asset/font/Satoshi-Medium.otf") format("opentype");
+    src: url("Satoshi-Medium.otf") format("opentype");
     font-weight: 500;
     font-style: normal;
     font-display: swap;
