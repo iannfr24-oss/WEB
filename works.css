@@ -17,12 +17,12 @@ body::-webkit-scrollbar {
 /* FONT */
 @font-face {
     font-family: satoshi regular;
-    src: url(Satoshi-Regular.otf);
+    src: url(Satoshi-Regular.otf) format("opentype");
 }
 
 @font-face {
     font-family: satoshi medium;
-    src: url(Satoshi-Medium.otf);
+    src: url(Satoshi-Medium.otf) format("opentype");
 }
 
 /* FONT END */
