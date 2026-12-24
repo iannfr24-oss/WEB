@@ -113,7 +113,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular";
     font-size: medium;
     line-height: 1.5;
 }
@@ -201,7 +201,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular"
     font-size: medium;
     line-height: 1.5;
 }
@@ -277,7 +277,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular";
     font-size: medium;
     line-height: 1.5;
 }
@@ -353,7 +353,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular;
     font-size: medium;
     line-height: 1.5;
 }
@@ -429,7 +429,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular";
     font-size: medium;
     line-height: 1.5;
 }
@@ -505,7 +505,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular;
     font-size: medium;
     line-height: 1.5;
 }
@@ -581,7 +581,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular;
     font-size: medium;
     line-height: 1.5;
 }
@@ -657,7 +657,7 @@ body::-webkit-scrollbar {
     overflow-wrap: break-word;
     word-break: normal;
     color: #000000;
-    font-family: "Satoshi", system-ui, sans-serif;
+    font-family: "satoshi regular;
     font-size: medium;
     line-height: 1.5;
 }
